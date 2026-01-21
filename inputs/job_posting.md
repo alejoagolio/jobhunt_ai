@@ -1,29 +1,25 @@
-Pasante de Operaciones
-Samsung Electronics
+Data Analyst Jr
+ACME Corp
 
 Descripción del puesto
-📢 ¿Estás listo/a para marcar la diferencia en el mundo de la tecnología?
+Buscamos un Data Analyst Jr para colaborar con el equipo de producto y operaciones en la creación de dashboards y análisis ad-hoc. Trabajarás con SQL, Python y herramientas de visualización para medir impacto y apoyar decisiones.
 
+Responsabilidades
+- Construir y mantener dashboards con métricas de producto y operaciones.
+- Preparar datasets limpios (ETL básico) y documentar supuestos.
+- Colaborar con stakeholders para definir KPIs y responder preguntas ad-hoc.
 
+Requisitos (must)
+- Conocimiento de SQL y bases de datos relacionales.
+- Manejo de Python para análisis de datos (pandas).
+- Inglés intermedio o superior.
+- Estudiante avanzado o graduado en Sistemas, Ingeniería, Economía o afines.
 
-⚡ ¡Sumate a nuestro Trainee Program 2026 y sé el futuro de la tecnología!⚡
+Deseables (nice-to-have)
+- Experiencia con dashboards (Looker/Tableau/Power BI).
+- Experiencia con Git y Docker.
 
-
-
-👉🏼 Buscamos estudiantes de Ingenieria Industrial para sumarse en nuestro equipo de Operaciones, en los departamentos de Planificación de la Producción y Proyectos. ¡Habilidades para trabajar en equipo, resolución de problemas y creatividad son imprescindibles!
-
-
-
-Si te identificás con esto, envianos tu CV a postulaciones.arg@samsung.com
-
-
-
-¡Te esperamos! 😎
-
-Requisitos
-Estudiantes de Ingenieria Industrial con manejo conversacional del idioma inglés y paquete Office.
-
-Otros requisitos
-Experiencia Experiencia Sin experiencia
-
-Nivel de estudios Universitario
+Beneficios
+- Modalidad híbrida (CABA).
+- Clases de inglés.
+- Cobertura médica y capacitación.

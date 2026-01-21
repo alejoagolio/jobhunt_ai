@@ -1,44 +1,32 @@
-## Alejo Fernando Agolio  
-**Gral. Pacheco, Buenos Aires (AR)** · **Remoto / Híbrido** · **Disponibilidad:** Febrero 2026 (preferencia part-time, flexible)  
-LinkedIn: https://www.linkedin.com/in/alejoagolio/ · Email: alejoagolio@gmail.com · Tel: +54 9 11 3290-3799
+## Juan Pérez  
+Ciudad Autónoma de Buenos Aires (AR) · Remoto/híbrido  
+LinkedIn: https://www.linkedin.com/in/juanperez/ · Email: juan.perez@example.com · Tel: +54 9 11 1111-1111
 
 ### Resumen
-Graduado de **Licenciatura en Tecnología Digital (UTDT)** con **promedio 8.9** (dic 2025). Me interesa arrancar mi carrera profesional en roles **Junior** donde pueda combinar tecnología + negocio: **Data Science**, **ML Engineering** o **Product**. Me motiva construir soluciones que tengan impacto real en el día a día (automatización, producto, eficiencia operativa).
-
-### Perfil personal (lo que te diferencia)
-- **High agency:** si me propongo algo, lo empujo hasta hacerlo realidad (o agoto todas las opciones razonables).
-- **Tranquilidad bajo presión:** tomo mejores decisiones en frío, sin desesperarme.
-- **Toma de decisiones:** me gusta analizar variables y elegir con criterio.
-- **Comunicación:** me hago cargo de presentaciones/pitches (en el proyecto final, hice el pitch).
+Graduado en Ingeniería en Sistemas (2024). Busco roles junior de Data/ML o Software donde pueda aplicar Python, SQL y analítica para mejorar operaciones. Me interesa construir soluciones con impacto y aprender metodologías de producto.
 
 ### Preferencias laborales
-- Roles: **Data Science Jr / ML Engineer Jr / Product Jr** (abierto a explorar).
-- Industrias: **Consultoría, startups, fintech** o empresas con fuerte cultura tecnológica.
-- Modalidad: **remoto/híbrido** (Argentina).
+- Roles: Data Analyst Jr / ML Engineer Jr / Software Engineer Jr  
+- Industrias: tecnología, fintech, consultoría  
+- Modalidad: remoto/híbrido (Argentina)
 
 ### Habilidades técnicas
-- **Programación:** Python, SQL, JavaScript, HTML/CSS, C++
-- **Data/ML:** pandas, scikit-learn, XGBoost, PyTorch; métricas y modelado en datasets desbalanceados
-- **Infra / Dev:** Git, Docker, AWS Lambda
-- **Datos:** PostgreSQL, MongoDB, Redis, Spark
-- **Herramientas:** Excel básico; Retool
+- Programación: Python, SQL, JavaScript, HTML/CSS  
+- Data/ML: pandas, scikit-learn, XGBoost  
+- Infra/Dev: Git, Docker, AWS Lambda  
+- Bases de datos: PostgreSQL, MongoDB
 
 ### Educación
-**Universidad Torcuato Di Tella (UTDT)** — Lic. en Tecnología Digital — **Promedio: 8.9** — **Graduación: dic 2025**  
-**Intercambio:** LUISS (Roma) — materias destacadas: liderazgo, emprendedurismo y cyberseguridad.
+**Universidad de la Tecnología** — Ingeniería en Sistemas — Graduación dic 2024
 
-### Proyectos destacados (selección)
-- **Proyecto Final UTDT:** sistema de pedidos y pagos por **QR** para restaurantes, con división de cuenta; **MVP funcional** integrado a **Fudo** vía API.  
-- **Generador de presupuestos (empresa familiar):** toma medidas/tipo de trabajo → calcula automáticamente → genera presupuesto en hoja; Python + Excel + **Retool**; idea de deploy en AWS para conectarlo a “sheet madre”.  
-- **Automatización de reservas deportivas:** script en Python que reserva tenis/pádel en el momento exacto en que se habilitan cupos (automatización web).  
-- **Gestor de gastos personales:** webapp con **Django** para cargar ingresos/egresos, categorizar y visualizar gráficos (curso Harvard, no finalizado).  
-- **Modelado/ML:** experiencia con RF/XGBoost/PCA/validación (enfoque en performance y generalización).  
-- **Simulación:** proyectos de simulación/Monte Carlo (incluyendo random walk geométrico para precio de acción).  
-- **Agencia de ski con agentes IA (exploratorio):** intento temprano de MVP (alcance corto).
+### Proyectos destacados
+- **Dashboard de métricas**: ETL en Python + dashboards con SQL y visualización.  
+- **API de reservas deportivas**: automatiza reservas en horario pico (Python).  
+- **Simulación de demanda**: modelos básicos con scikit-learn para predicción.
 
-### Experiencia emprendedora
-- **Amazon FBA (USA) desde Argentina:** gestión de stock/operativa entre almacenes y comunicación en inglés con terceros; aprendizaje de ejecución y coordinación.
+### Experiencia
+- **Práctica pre-profesional**: soporte de datos y scripts internos (6 meses).
 
 ### Idiomas
-- **Inglés:** avanzado / bilingüe  
-- **Italiano:** básico
+- Inglés: avanzado  
+- Español: nativo

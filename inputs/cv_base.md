@@ -1,45 +1,32 @@
-## Alejo Fernando Agolio  
-Gral. Pacheco, Buenos Aires · Remoto/Híbrido (AR) · +54 9 11 3290-3799 · alejoagolio@gmail.com  
-LinkedIn: https://www.linkedin.com/in/alejoagolio/
+## Juan Pérez  
+Ciudad Autónoma de Buenos Aires · Remoto/híbrido (AR) · +54 9 11 1111-1111 · juan.perez@example.com  
+LinkedIn: https://www.linkedin.com/in/juanperez/
 
 ### Perfil
-Graduado en Tecnología Digital (UTDT, promedio 8.9). Interesado en roles Junior de Data Science / ML Engineering / Product. Experiencia construyendo automatizaciones y MVPs: integración con APIs, scripts productivos, apps web y proyectos de data/ML. Enfoque en soluciones con impacto real y ejecución fuerte.
+Graduado en Ingeniería en Sistemas (2024). Busco rol junior en Data/ML o Software, con foco en automatizaciones, ETL y modelos básicos que mejoren decisiones.
 
 ### Educación
-**Universidad Torcuato Di Tella (UTDT)** — Licenciatura en Tecnología Digital — **Promedio 8.9** — **Dic 2025**  
-**LUISS (Roma)** — Intercambio académico — materias destacadas: liderazgo, emprendedurismo y cyberseguridad.
+**Universidad de la Tecnología** — Ingeniería en Sistemas — Promedio 8.5 — Dic 2024
 
 ### Proyectos
-**Sistema de pedidos y pagos por QR (Proyecto Final UTDT)**  
-- Desarrollé un MVP para pedir y pagar en restaurantes dividiendo la cuenta vía QR.  
-- Integración con **Fudo** mediante **API**, con flujo funcional end-to-end listo para piloto.
+**Dashboard de métricas operativas**  
+- ETL en Python (pandas) y SQL; visualizaciones para indicadores semanales.
 
-**Generador automático de presupuestos (empresa familiar) — Python / Excel / Retool / AWS**  
-- Automaticé la generación de presupuestos a partir de medidas y tipo de trabajo, reduciendo carga manual y errores.  
-- Implementé un script en **Python** conectado a una planilla “madre” de cotizaciones y salida en hoja de cálculo; UI en **Retool**.  
-- Diseñé el approach para alojarlo en **AWS** y mantenerlo conectado a la base de cotizaciones.
+**API de reservas deportivas (Python)**  
+- Automatiza reservas en horarios pico; manejo de colas y validaciones.
 
-**Automatización de reservas deportivas — Python (web automation)**  
-- Construí un sistema que ejecuta reservas de canchas (tenis/pádel) en el instante en que se habilitan cupos.  
-- Resolví el problema de competencia por horarios automatizando el flujo completo de reserva desde input del usuario.
+**Simulación y modelos de demanda**  
+- Modelos sencillos con scikit-learn; pruebas con XGBoost.
 
-**Gestor de gastos personales — Django / HTML / CSS / JS**  
-- Webapp para registrar ingresos/egresos, categorizar movimientos y visualizar reportes/gráficos.  
-- Implementé CRUD y visualización para seguimiento financiero personal.
-
-**Modelado y simulación (académico/práctico) — Python / pandas / sklearn / XGBoost**  
-- Experiencia construyendo y evaluando modelos (incluyendo datasets desbalanceados) y simulaciones tipo Monte Carlo.
-
-### Experiencia emprendedora
-**Amazon FBA (Estados Unidos) — Emprendimiento (equipo de 3)**  
-- Operación de compra/venta con gestión de inventario y coordinación logística con almacenes.  
-- Comunicación en inglés con terceros y manejo de procesos operativos end-to-end.
+### Experiencia
+**Práctica pre-profesional — Soporte de datos (6 meses)**  
+- Limpieza de datos, consultas SQL y scripts en Python para reportes internos.
 
 ### Habilidades
-- **Lenguajes:** Python, SQL, JavaScript, HTML/CSS, C++  
-- **Data/ML:** pandas, scikit-learn, XGBoost, PyTorch  
-- **Infra/Dev:** AWS Lambda, Docker, Git  
-- **Datos:** PostgreSQL, MongoDB, Redis, Spark
+- Lenguajes: Python, SQL, JavaScript, HTML/CSS  
+- Data/ML: pandas, scikit-learn, XGBoost  
+- Infra/Dev: Docker, Git, AWS Lambda  
+- Bases de datos: PostgreSQL, MongoDB
 
-### Actividades
-- Pitch y presentaciones: responsable del pitch del proyecto final (comunicación y ownership).
+### Idiomas
+- Inglés avanzado · Español nativo
