@@ -1,0 +1,22 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Env/config
+.env
+
+# Outputs and generated artifacts
+outputs/
+
+# CrewAI / tooling caches
+.cache/
